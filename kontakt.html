@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE - Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CORE</h1>
+        <p>PILATES STUDIO</p>
+
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="treninzi.html">Treninzi</a>
+            <a href="cenovnik.html">Cenovnik</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <h2 class="naslov">Kontaktiraj nas</h2>
+
+    <div class="kontakt">
+
+        <div class="podaci">
+            <h3>CORE Pilates Studio</h3>
+            <p>Lokacija: Novi Sad</p>
+
+            <h3>Radno vreme</h3>
+            <p>Ponedeljak - petak: 08:00 - 21:00</p>
+            <p>Subota: 09:00 - 15:00</p>
+            <p>Nedelja: neradni dan</p>
+        </div>
+
+        <form>
+            <label for="ime">Ime i prezime</label>
+            <input type="text" id="ime" name="ime" required>
+
+            <label for="email">Email adresa</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="trening">Vrsta treninga</label>
+            <select id="trening" name="trening">
+                <option>Reformer pilates</option>
+                <option>Grupni trening</option>
+                <option>Individualni trening</option>
+            </select>
+
+            <label for="poruka">Poruka</label>
+            <textarea id="poruka" name="poruka" rows="5"></textarea>
+
+            <button type="submit" class="dugme">Pošalji</button>
+        </form>
+
+    </div>
+
+    <footer>
+        <p>CORE Pilates Studio | Novi Sad</p>
+        <p>2026. Sva prava zadržana.</p>
+    </footer>
+
+</body>
+</html>

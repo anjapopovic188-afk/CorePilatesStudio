@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: linen;
+    color: saddlebrown;
+}
+
+header {
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    letter-spacing: 8px;
+    margin: 0;
+}
+
+header p {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+nav {
+    text-align: center;
+    margin-top: 25px;
+}
+
+nav a {
+    color: saddlebrown;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: rosybrown;
+    text-decoration: underline;
+}
+
+.naslovna {
+    background-image: url("slike/studio.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 180px 20px;
+}
+
+.naslovna h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+.naslovna p {
+    font-size: 20px;
+}
+
+.dugme {
+    display: inline-block;
+    background-color: rosybrown;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.dugme:hover {
+    background-color: saddlebrown;
+}
+
+.onama {
+    width: 85%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.opis {
+    display: inline-block;
+    width: 45%;
+    text-align: left;
+    line-height: 1.8;
+    margin: 10px;
+    vertical-align: middle;
+}
+
+.onama img {
+    width: 45%;
+    border-radius: 8px;
+    margin: 10px;
+    vertical-align: middle;
+}
+
+.naslov {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin: 50px 0;
+}
+
+.treninzi, .paketi {
+    width: 95%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.kartica, .paket {
+    display: inline-block;
+    width: 25%;
+    background-color: white;
+    border: 2px solid tan;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.kartica img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.kartica p {
+    line-height: 1.6;
+}
+
+.kartica:hover, .paket:hover {
+    border-color: saddlebrown;
+}
+
+.paket:nth-child(2) {
+    background-color: antiquewhite;
+}
+
+.paket h3 {
+    letter-spacing: 3px;
+}
+
+.paket h2 {
+    color: saddlebrown;
+}
+
+.napomena {
+    text-align: center;
+    margin: 40px;
+}
+
+.kontakt {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.podaci {
+    display: inline-block;
+    width: 40%;
+    text-align: left;
+    line-height: 1.7;
+    vertical-align: top;
+    margin: 10px;
+}
+
+form {
+    display: inline-block;
+    width: 40%;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    margin: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid tan;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: saddlebrown;
+    background-color: linen;
+}
+
+footer {
+    background-color: saddlebrown;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 15px;
+    }
+
+    .naslovna {
+        padding: 80px 15px;
+    }
+
+    .naslovna h2 {
+        font-size: 30px;
+    }
+
+    .opis, .onama img {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .kartica, .paket {
+        display: block;
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    .podaci, form {
+        display: block;
+        width: 80%;
+        margin: 20px auto;
+    }
+}
